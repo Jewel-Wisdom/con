@@ -1,0 +1,138 @@
+<html>
+    <head>
+        <tittle>Array</tittle>
+    </head>
+    <body>
+        <p>How to declare the array?
+            <h4 id="declaration_of_arrays"></h4>
+        </p>
+        
+        <hr>
+        <p>How to fetch the first element of the array</p>
+        <h4 id="access_first_element"></h4>
+        </p>
+<hr>
+        <p>How to fetch the second element of the array</p>
+        <h4 id="access_second_element"></h4>
+        </p>
+<hr>
+        <p>How to fetch the third element of the array</p>
+        <h4 id="access_third_element"></h4>
+        </p>
+<hr>
+        <p>How to get the lenght of the array</p>
+        <h4 id="display_lenght_of_array"></h4>
+    </p>
+    <hr>
+        <p>How to loop the array</p>
+        <h4 id="loop_the_array"></h4>
+        </p>
+<hr>
+        <p>How to add element to the end of the array</p>
+        <h4 id="add_element_at_the_end_of_the_array"></h4>
+        </p>
+<hr>
+        <p>How to add more element to the end of thye array</p>
+        <h4 id="add_more_element_to_the_end_of_the_array"></h4>
+        </p>
+<hr>
+
+    <p>How to declare the array with alphabets</p>
+    <h4 id="display_alphabets_array"></h4>
+    </p>
+ <hr>
+ 
+
+<p>How to declare the sort with alphabets</p>
+<h4 id="display_sorted_alphabets_array"></h4>
+</p>
+<hr>
+       
+
+<p>How to reverse the array with alphabets</p>
+<h4 id="display_reversed_alphabets_array"></h4>
+</p>
+<hr>
+
+
+<p>How to declare the array with numbers</p>
+<h4 id="display_number_array"></h4>
+</p>
+<hr>
+
+
+<p>How to find the maxium number from the arrays</p>
+<h4 id="display_maximum_number"></h4>
+</p>
+<hr>
+
+<p>How to find thye minimum number from the arrays</p>
+<h4 id="display_minimum_number"></h4>
+</p>
+<hr>
+    </body>
+    
+
+    <script>
+    var fruits= ["mango", "orange", "apple"];
+    console.log(fruits);
+    document.getElementById("declaration_of_arrays").innerHTML=fruits;
+
+    var first_fruit=fruits[0];
+    console.log(first_fruit);
+    document.getElementById("access_first_element").innerHTML=first_fruit;
+
+    var second_fruit = fruits[1];
+        console.log(second_fruit);
+        document.getElementById("access_second_element").innerHTML = second_fruit;
+
+    var third_fruit = fruits[2];
+        console.log(third_fruit);
+        document.getElementById("access_third_element").innerHTML = third_fruit;
+    
+        var lenght_of_array= fruits.length;
+            console.log(lenght_of_array);
+            document.getElementById("display_lenght_of_array").innerHTML = lenght_of_array;
+
+    var array_value="";
+    for(i=0; i < fruits.length; i++){
+        console.log(fruits[i]);
+        array_value= array_value + fruits[i] +"<br>"
+    }
+    document.getElementById("loop_the_array").innerHTML = array_value
+
+    fruits.push("Lemon");
+    console.log(fruits);
+    document.getElementById("add_element_at_the_end_of_the_array").innerHTML = fruits
+
+    fruits.push("Cherry");
+        console.log(fruits);
+        document.getElementById("add_more_element_to_the_end_of_the_array").innerHTML = fruits
+
+        var alphabets = ["d","k","o","y","t"];
+        console.log(alphabets);
+        document.getElementById("display_alphabets_array").innerHTML = alphabets;
+
+        alphabets.sort();
+        console.log(alphabets);
+        document.getElementById("display_sorted_alphabets_array").innerHTML = alphabets;
+
+        alphabets.reverse();
+            console.log(alphabets);
+            document.getElementById("display_reversed_alphabets_array").innerHTML = alphabets;
+       
+
+       var numbers = ["6", "4", "2", "3", "25"];
+        console.log(numbers);
+        document.getElementById("display_number_array").innerHTML = numbers;
+
+        var mazimum_number = Math.max.apply(Math,numbers);
+            console.log(mazimum_number);
+            document.getElementById("display_maximum_number").innerHTML = mazimum_number;
+
+        var minimum_number = Math.min.apply(Math, numbers);
+            console.log(minimum_number);
+            document.getElementById("display_minimum_number").innerHTML = minimum_number;
+        
+    </script>
+</html>
